@@ -1,0 +1,247 @@
+:root {--blue: #1089FF;}
+
+
+.bgGrey {background-color: #f8f9fa;}
+.width {width: 100%;margin: 0 auto;}
+.gryTxt, .grySpn span, .gryP p, .gryP option, .gryP select {font: normal 1.1rem/1.7 'Muli';letter-spacing: -.5px;color: gray;}
+
+
+.bgBlue:after {position: absolute;content: '';top: 0; left: 0;width: 100%; height: 100%;background-color: var(--blue);opacity: 0.8;}
+.btn button {display: inline-block;transition: .5s;font: normal 14px 'Oswald', sans-serif;letter-spacing: .2rem;background-color: var(--blue);color: white;border: 1px solid transparent;border-radius: 0.25rem;text-transform: uppercase;}
+.btn button:hover {background-color: #0062c3;cursor: pointer;}
+.titleSp {font: 100 22px "Dancing Script", sans-serif;color: var(--blue);}
+.titleH1 {font: normal 35px "Oswald", sans-serif;margin: 0 0 30px;padding: 0 0 30px;position: relative;}
+.tleLine:after {position: absolute;content:'';height: 2px;width: 50px;background-color: var(--blue);bottom: 0;left: 0;}
+.tleLineC:after {position: absolute;content:'';height: 2px;width: 50px;background-color: var(--blue);bottom: 0;left: 50%;transform: translateX(-50%);}
+.headcontact, nav {display: none;}
+
+
+.wth100, #sec5 input {width: 100%;}
+.mrgnB30 {margin-bottom: 30px;}
+.mrgnB20 {margin-bottom: 20px;}
+.mrgnB10 h3 {margin-bottom: 10px;}
+.mrgnLR15 {margin: 0 15px;}
+.pdngLR15 {padding: 0 15px;}
+.pdngConTB {padding: 55px 0;}
+.flexClm,.flexClm form p, #fitems {display: flex;flex-direction: column;}
+
+.sec5form p {margin-bottom: 1rem;}
+
+
+/*Head Section*/
+.headitm {width: 50%;}
+#headicon {display: flex;justify-content: end;font-size: 1.3rem;}
+.headtext p {font: 300 1rem/1.7 'Muli', sans-serif;color: grey;}
+#head .letter {font-size: 18px;padding: 10px 8px;}
+#headicon i:hover {cursor: pointer;}
+
+#head {margin: 0 auto;padding: 38px 15px;}
+#headC {display: flex;align-items: center;justify-content: space-between;}
+
+#head .icon {
+    margin: 4px 8px 0 0;
+    padding: 10px;
+    background-color: var(--blue);
+    color: white;
+    border-radius: 50%;
+    font-size: 15px;
+}
+
+
+/*Header Image Section*/
+#headerimg {
+    background: url('../img/bgimg1.webp') top left / cover no-repeat;
+    position: relative;
+    height: 100vh;
+    min-height: 700px;
+    display: flex;
+    flex-direction: column;
+}
+
+#black {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background-color: #222;
+    opacity: 0.3;
+}
+
+#hCon3 {margin-top: -20px;}
+#hContent {position: absolute;width: 100%; height: 100%;}
+#hCon3 h1 {font: 400 3rem/1.2 'Oswald', sans-serif;}
+#hCon3 p {margin: 10px 0 1rem 0;color: white;}
+#hCon3 .button a, #iButton {padding: 1rem 3rem;}
+
+#hCon2 {
+    margin: 0 auto;
+    height: 100%;
+    color: white;
+    display: flex;
+    text-align: end;
+    justify-content: end;
+    align-items: center;
+}
+
+
+/*Section 1 (About Us)*/
+#sec1 button {padding: 20px 30px;}
+
+
+/*Section 2*/
+#sec2con {padding: 60px 0;}
+#sec2con img {width: 70px;}
+#sec2 h3 {font: normal 20px "Oswald", sans-serif;}
+
+
+/*Section 3 (bgBlue)*/
+#sec3con {position: relative;background: url('../img/bgimg1.webp') center / cover no-repeat fixed;}
+#sec3 {position: relative;z-index: 1;}
+#sec3itms {display: flex;flex-wrap: wrap;text-align: center;justify-content: space-evenly;}
+.sec3itm {flex-grow: 1;flex-basis: 0;}
+#sec3 span, #sec8 p {color: white;}
+#sec3 h3, #sec8 h2 {font: normal 50px "Oswald", sans-serif;color: white;}
+
+
+/*Section 4 (Destination)*/
+#sec4items {display: flex;flex-wrap: wrap;}
+.sec4itm {box-shadow: 1px 1px 30px rgb(199, 199, 199);display: flex;flex-direction: column;margin-bottom: 1.5rem;}
+#sec4text, #sec6text, #sec7text {text-align: center;margin-bottom: 3rem;display: flex;justify-content: center;}
+.sec4itcon {padding: 1.5rem;}
+.sec4itm h3 {font: normal 18px  "Oswald", sans-serif;}
+.sec4itm h3 i {font-size: 14px;color: var(--blue);margin-right: .25rem;}
+.sec4itm p i {font-size: 19px;}
+.sec4bottom {display: flex;justify-content: space-between;}
+.card4But {padding: 5px 10px;border-radius: 4px;color: white;background-color: var(--blue);font: normal 22px "Muli", sans-serif;}
+
+
+/*Section 5 (Book Now)*/
+#sec5img {margin-bottom: 20px;}
+#sec5 input, #sec5 select, #sec5 textarea {margin-top: 0.5rem;padding: 0.6rem 0.7rem; border: 1px solid lightgrey;border-radius: 4px;}
+.btn button {padding: 20px 60px;margin-bottom: 20px;}
+#sec5 input, #sec5 select, #sec5 textarea {transition: .3s;}
+#sec5 input:focus, #sec5 select:focus, #sec5 textarea:focus {outline: none;border: 1px solid #90c8ff;}
+#sec5 select, #sec5 option {color: #495057;padding: 9px 12px;}
+
+
+/*Section 6 (Team)*/
+.sec6img {overflow: hidden;width: 100%;position: relative;margin-bottom: 30px;}
+.sec6img img {transition: .3s;display: block;max-width: 100%;}
+.sec6H:hover img {transform: scale(1.05);}
+.sec6icons {position: absolute;color: white;bottom: 0;display: flex;flex-direction: column;margin: 10px;}
+.sec6icons a {padding: .4em;background-color: white;color: var(--blue);margin-bottom: 10px;transition: .3s;}
+.sec6icons a:hover {background-color: black;color: white;}
+.sec6cont {text-align: center;}
+#sec6 h3 {font: normal 35px "Oswald", sans-serif;margin: 0 0 .5rem;}
+.sec6cont p {font: normal 1.1rem 'Muli';letter-spacing: -.5px;color: var(--blue);margin-bottom: 5px;}
+
+
+/*Section 7 (Testimonial)*/
+.sec7itm {margin-bottom: 1.5em;}
+.sec7text {border: 1px solid rgb(192, 192, 192);border-radius: 5px;padding: 30px;position: relative;}
+.sec7text p {font: italic .8em/1.7 'Muli', sans-serif;}
+.narrowP {width: 95%;}
+.spanimg {position: absolute;bottom: 22px;right: 16px;}
+.spanimg img {width: 18px;}
+.sec7cont {display: flex;}
+.s7img {margin-right: 1em;}
+.s7img img {width: 50px;border-radius: 50%;}
+.s7c p {font: 600 15px 'Muli', sans-serif; margin: 4px 0;font-size: 15px;color: black;}
+.s7c span {font-size: 14px;color: lightgrey;}
+
+
+/*Section 8 (bgBlue)*/
+.btnOg button {background-color:  #ffa139;}
+.btnOg button:hover {background-color: #ff8f13;}
+#sec8con {position: relative;background: url('../img/boat.webp') center / cover no-repeat fixed;}
+#sec8 {position: relative;z-index: 1;text-align: center;}
+#sec8 h2 {font-size: 2rem;}
+#sec8 p {font-size: 1.25rem;margin: 8px 0 12px;}
+
+
+/*Footer Section*/
+#footCon {padding: 80px 0;}
+.ftext, #footCon a, #fbottom p {font: normal 15px/1.7 'Muli', sans-serif;word-spacing: -1px;}
+#footCon h4 {display: inline-block;font: normal 16px 'Oswald', sans-serif;text-transform: uppercase;border-bottom: 2px solid var(--blue);}
+#footCon a {color: var(--blue);} .ftext, #fbottom p {color: gray;}
+#footCon a:hover {text-decoration: underline;}
+ul {margin-bottom: 20px;} 
+ul li {margin-bottom: 10px;}
+#fbottom {padding-top: 7rem;text-align: center;}
+#fbottom i {color: #f23a2e;}
+
+
+
+@media screen and (min-width: 576px) {
+    .width {max-width: 540px;}
+}
+
+@media screen and (min-width: 768px) {
+    .width {max-width: 720px;}
+    .pdngConTB {padding: 110px 0;}
+
+    #sec1, #sec2, #sec5 form, #sec7items {display: flex;justify-content: space-between;}
+    .sec1itm, .sec2itm {max-width: 50%;}
+    #sec2, #sec5 form, #sec6items, #sec7items {flex-wrap: wrap;}
+
+    #sec3con, #sec4con, #sec8con {padding: 5em 0;}
+    .sec3itm, .sec3itm:last-child {width: 20%;} 
+    .sec4itm {max-width: 45.5%;}
+
+    #sec5, #sec5 form, #sec6items {flex-direction: row;}
+    .sec5itm:first-child {width: 58%;}
+    .sec5itm:last-child {width: 42%;}
+    #sec5 .formitm  {width: 44%;}
+    .sec5row {padding-top: 5px;}
+    .formitmH, .sec6img img, .narrowP {width: 100%;}
+    .sec6itm, .sec7itm {width: 50%;}
+    #sec8 {width: 450px;} 
+}
+
+@media screen and (min-width: 992px) {
+    .width {max-width: 960px;}
+
+    #head {padding: 40px 0;}
+    #headicon {display: none;}
+    .headitm {display: flex;align-items: start;padding: 0 15px;}
+    .headtext h4 {font: normal 1.2rem "Oswald", sans-serif;}
+    .alignC {align-self: center;}
+    
+    nav {
+        position: absolute;
+        z-index: 10;
+        display: block;
+        padding: 10px;
+        background-color: var(--blue);
+        color: white;
+        font: 900 16px "Oswald", sans-serif;
+        width: 100%;
+    }
+
+    menu {
+        display: flex;
+        max-width: 1110px;
+        margin: 0 auto;
+        justify-content: center;
+        align-items: center;
+    }
+
+    nav li {padding: 22px 22.5px;letter-spacing: .05rem;}
+    nav li:first-child {padding: 7px 0 5px 0;margin: 0 22.5px;border-bottom: 2.5px solid white;}
+
+    #hCon3 {width: 550px;}
+
+    .sec2itm, .sec7itm {width:33.33% ;}
+    .sec3itm {width: 20%;} 
+    .sec4itm {max-width: 30%;}
+    .sec6itm, .fitm {width: 25%;}
+    .narrowP {width: 95%;}
+    #sec8 {width: 600px;}
+    #fitems {flex-direction: row;}
+}
+
+@media screen and (min-width: 1200px) {
+    .width {max-width: 1140px;}
+    #hCon3 {width: 670px;}
+    .sec4itm {max-width: 30.7%;}
+    #sec8 {width: 100%;} 
+}
